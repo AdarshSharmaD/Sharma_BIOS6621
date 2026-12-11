@@ -1,39 +1,43 @@
 # Sharma_BIOS6621
 
-Repository for BIOS_6621 Statistical Consulting.
-Author: Adarsh Sharma
-
-## Project folders
-
-- Background: Study descriptions, assignment instructions, data dictionaries, and reference materials.
-- Code: R scripts for data preparation and statistical analysis.
-- Reports: R Markdown reports and their knitted HTML, Word, or PDF output.
-- DataProcessed: Cleaned or transformed datasets created by code.
-- DataRaw: Original datasets.
-
-## Reproducibility
-
-Data corrections will be made in code rather than by editing the raw data.
-Reports will use relative file paths so the project can run on another computer.
+BIOS 6621 Statistical Consulting  
+**Author:** Adarsh Sharma
 
 ## Dr. Guth’s final OSCE report
 
-- [Knitted HTML report](Reports/Guth_FinalReport1.html)
-- [R Markdown source and analysis code](Reports/Guth_FinalReport1.Rmd)
+This project compares pre-clerkship OSCE scores and OPC final course grades
+by institutional underrepresented in medicine (URM) status. It also includes
+an exploratory comparison of USMLE Step 1 and Step 2 CK scores.
 
-The report compares pre-clerkship OSCE scores and OPC final course grades
-by institutional URM status.
+- [Final report (HTML)](Reports/Guth_FinalReport1.html)
+- [R Markdown source and analysis code](Code/Guth_FinalReport01.Rmd)
 
-### Data sources
+To view the formatted report, download the HTML file from GitHub and open
+it in a web browser.
 
-| File | Source and contents | Creation date |
-|---|---|---|
-| `BIOS6621_Guth_data.csv` | BIOS 6621 course-provided student data used in the analysis. | Unavailable |
-| `BIOS6621_Guth_data_values.csv` | BIOS 6621 course-provided reference for variable codes. | Unavailable |
+## Repository folders
 
-### Reproduce the report
+| Folder | Contents |
+|---|---|
+| `Background/` | Study descriptions, assignment instructions, and reference materials |
+| `Code/` | R scripts and R Markdown source files |
+| `Reports/` | Knitted reports |
+| `DataProcessed/` | Cleaned or derived datasets |
+| `DataRaw/` | Location for original input files |
 
-Place an authorized copy of `BIOS6621_Guth_data.csv` in `DataRaw/`.
-Open `Reports/Guth_FinalReport1.Rmd` in RStudio and click **Knit**.
-The report uses `rmarkdown`, `bookdown`, `knitr`, `dplyr`, `tidyr`,
-`tidyselect`, `ggplot2`, `lme4`, and `kableExtra`.
+## Data sources
+
+| File | Description |
+|---|---|
+| `BIOS6621_Guth_data.csv` | Course-provided student data used in the analysis |
+| `BIOS6621_Guth_data_values.csv` | Course-provided reference for variable codes |
+
+## Reproduce the report
+
+1. Place an authorized copy of `BIOS6621_Guth_data.csv` in `DataRaw/`.
+2. Open `Sharma_BIOS6621.Rproj` in RStudio.
+3. Open `Code/Guth_FinalReport01.Rmd` and click **Knit**.
+4. Save the knitted HTML as `Reports/Guth_FinalReport1.html`.
+
+The source uses relative file paths. The report’s appendix lists the R
+and package versions used to generate the report.
