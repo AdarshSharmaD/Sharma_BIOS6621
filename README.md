@@ -1,39 +1,35 @@
 # Sharma_BIOS6621
 
-Repository for BIOS_6621 Statistical Consulting.
+This is my repository for BIOS 6621 Statistical Consulting.  
 Author: Adarsh Sharma
 
-## Project folders
+## Dr. Guth’s OSCE project
 
-- Background: Study descriptions, assignment instructions, data dictionaries, and reference materials.
-- Code: R scripts for data preparation and statistical analysis.
-- Reports: R Markdown reports and their knitted HTML, Word, or PDF output.
-- DataProcessed: Cleaned or transformed datasets created by code.
-- DataRaw: Original datasets.
+For this project, I looked at whether URM and non-URM students differed
+in mean scores on each of the 16 pre-clerkship Objective Structured Clinical
+Examination (OSCE) assessments. I used the University of Colorado School
+of Medicine’s definition of underrepresented in medicine (URM) because
+Dr. Guth’s question focused on students and assessments at that school.
 
-## Reproducibility
+I used a mixed-effects model to see whether the score difference between
+the groups varied by assessment. I also compared OPC final course grades
+and added an exploratory comparison of USMLE Step 1 and Step 2 CK scores.
 
-Data corrections will be made in code rather than by editing the raw data.
-Reports will use relative file paths so the project can run on another computer.
+## Project files
 
-## Dr. Guth’s final OSCE report
+- [Final HTML report](Reports/Guth_FinalReport01.html) — download the file and open it in a web browser to read the formatted report.
+- [Final report R Markdown](Code/Guth_FinalReport01.Rmd) — the code I used to run the analysis and knit the final report.
+- [Data checking report](Reports/Data-Checking.pdf) and [R Markdown source](Code/Data-Checking.Rmd) — I checked for duplicate student IDs, counted missing OSCE scores, reviewed variable codes and score ranges, and plotted score distributions to see where scores clustered near 100.
+- [Scope of work](Reports/SOW_Guth.pdf) — the original project questions and analysis plan.
 
-- [Knitted HTML report](Reports/Guth_FinalReport1.html)
-- [R Markdown source and analysis code](Reports/Guth_FinalReport1.Rmd)
+## How to run the report
 
-The report compares pre-clerkship OSCE scores and OPC final course grades
-by institutional URM status.
+I keep the student-level data local. If you have an authorized copy of
+`BIOS6621_Guth_data.csv`, place it in the `DataRaw/` folder on your computer.
+Open `Sharma_BIOS6621.Rproj` in RStudio, then open
+`Code/Guth_FinalReport01.Rmd` and click **Knit**.
 
-### Data sources
-
-| File | Source and contents | Creation date |
-|---|---|---|
-| `BIOS6621_Guth_data.csv` | BIOS 6621 course-provided student data used in the analysis. | Unavailable |
-| `BIOS6621_Guth_data_values.csv` | BIOS 6621 course-provided reference for variable codes. | Unavailable |
-
-### Reproduce the report
-
-Place an authorized copy of `BIOS6621_Guth_data.csv` in `DataRaw/`.
-Open `Reports/Guth_FinalReport1.Rmd` in RStudio and click **Knit**.
-The report uses `rmarkdown`, `bookdown`, `knitr`, `dplyr`, `tidyr`,
-`tidyselect`, `ggplot2`, `lme4`, and `kableExtra`.
+The report creates the datasets it needs during knitting, so
+`DataProcessed/` can stay empty. The data checking file also uses
+`BIOS6621_Guth_data_values.csv`, the course-provided coding reference.
+The final report appendix lists the R and package versions I used.
