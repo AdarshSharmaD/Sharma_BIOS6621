@@ -5,27 +5,31 @@ Author: Adarsh Sharma
 
 ## Dr. Guth’s OSCE project
 
-For this project, I looked at whether students classified as URM by the
-University of Colorado School of Medicine scored differently from non-URM
-students on each of the 16 pre-clerkship OSCE assessments. I used the
-school’s URM definition because the question was about students at that
-school and how they performed on its assessments.
+For this project, I looked at whether URM and non-URM students differed
+in mean scores on each of the 16 pre-clerkship Objective Structured Clinical
+Examination (OSCE) assessments. I used the University of Colorado School
+of Medicine’s definition of underrepresented in medicine (URM) because
+Dr. Guth’s question focused on students and assessments at that school.
 
-I used a mixed-effects model to see whether the difference between the
-groups varied by assessment. I also compared OPC final course grades and
-added an exploratory comparison of USMLE Step 1 and Step 2 CK scores.
+I used a mixed-effects model to see whether the score difference between
+the groups varied by assessment. I also compared OPC final course grades
+and added an exploratory comparison of USMLE Step 1 and Step 2 CK scores.
 
 ## Project files
 
-- [Final HTML report](Reports/Guth_FinalReport1.html) — download it and open it in a web browser to read the formatted report.
-- [Final report R Markdown](Code/Guth_FinalReport01.Rmd) — this is the file I used to run the analysis and knit the report.
-- [Data checking R Markdown](Code/Data-Checking.Rmd) — before running the analysis, I checked for duplicate student IDs, counted missing OSCE scores, and reviewed the variable codes and score ranges. I also plotted the OSCE scores to see which assessments had many scores at or near 100.
+- [Final HTML report](Reports/Guth_FinalReport01.html) — download the file and open it in a web browser to read the formatted report.
+- [Final report R Markdown](Code/Guth_FinalReport01.Rmd) — the code I used to run the analysis and knit the final report.
+- [Data checking report](Reports/Data-Checking.pdf) and [R Markdown source](Code/Data-Checking.Rmd) — I checked for duplicate student IDs, counted missing OSCE scores, reviewed variable codes and score ranges, and plotted score distributions to see where scores clustered near 100.
+- [Scope of work](Reports/SOW_Guth.pdf) — the original project questions and analysis plan.
 
 ## How to run the report
 
-I keep the student data locally. With an authorized copy of
-`BIOS6621_Guth_data.csv`, place it in your local `DataRaw/` folder. Open
-`Sharma_BIOS6621.Rproj` in RStudio, then open `Code/Guth_FinalReport01.Rmd`
-and click **Knit**.
+I keep the student-level data local. If you have an authorized copy of
+`BIOS6621_Guth_data.csv`, place it in the `DataRaw/` folder on your computer.
+Open `Sharma_BIOS6621.Rproj` in RStudio, then open
+`Code/Guth_FinalReport01.Rmd` and click **Knit**.
 
-The appendix of the final report lists the R and package versions I used.
+The report creates the datasets it needs during knitting, so
+`DataProcessed/` can stay empty. The data checking file also uses
+`BIOS6621_Guth_data_values.csv`, the course-provided coding reference.
+The final report appendix lists the R and package versions I used.
