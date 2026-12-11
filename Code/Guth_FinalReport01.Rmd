@@ -726,6 +726,8 @@ Among students with known institutional URM status, partial OSCE records were mo
 
 These findings apply to the supplied student records. The file contained 199 students, compared with approximately 180 anticipated at the start of the consultation, and lacked an eligibility indicator to resolve that discrepancy. The Hyde physical examination result identifies one assessment for closer review. The data did not link students’ scores to individual standardized patient raters or their characteristics, so the analysis could not determine whether rater bias contributed to the observed difference.
 
+Applying the Holm adjustment across the 16 assessments reduced the chance of a false-positive finding across the set of tests, while making smaller differences harder to detect on any individual assessment.
+
 ## Appendix
 
 ### Availability of OSCE scores by institutional URM status
